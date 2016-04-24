@@ -1,9 +1,9 @@
-This wiki is a how-to guide on how to set up the timing equipment for the Vikings Ski Club (Ipswich, UK).
+### This wiki is a how-to guide on how to set up the timing equipment for the Vikings Ski Club (Ipswich, UK).
 
 * [Software](wiki/Software)
 * [Hardware](wiki/Hardware-Setup)
 
-Some important links:
+### Some important links:
 * Software is supplied by [Vola](http://www.vola.fr):
 	* [SkiAlp Pro](http://alge-timing.com/download/Software/vola/SkiAlp-Pro-Alge-Pak.exe)
 	* [Manual](http://www.vola.fr/docs/skialp-pro/169/SkiAlp-Pro-Faq-ENG.pdf)
