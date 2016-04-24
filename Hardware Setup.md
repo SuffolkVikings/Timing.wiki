@@ -7,3 +7,13 @@
 * Lazer finishing gates
 * Starting hooter
 * Cables for connecting them all
+
+### The hardware connections
+
+The hardware gets set up as follows
+
+```
+starting gates ─────┐
+                    ├─────> timing box ─────>  Timmy-2 ─────> Computer
+finishing gates ────┘
+```
