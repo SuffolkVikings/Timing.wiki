@@ -31,3 +31,5 @@ The starting and finishing boxes have fixed connections to the box in the hut.
 Connect the timing box in the hut to Timmy-2 (connection slots are labelled)
 
 Finally, the Timmy-2 is connected to the computer via the Serial-to-USB cable.
+
+**NB: the cables that connect the gates to the timing boxes and the timing box to the Timmy-2 are all banana clips
