@@ -13,9 +13,13 @@
 The hardware gets set up as follows
 
 ```
-starting gates ─────┐
-                    ├─────> timing box ─────>  Timmy-2 ─────> Computer
-finishing gates ────┘
+┌─────────────────┐
+│ starting gates  ├─┐ 
+└─────────────────┘ │      ┌────────────┐      ┌─────────┐     ┌──────────┐
+                    ├─────>┤ timing box ├─────>┤ Timmy-2 ├────>┤ Computer │
+┌─────────────────┐ │      └────────────┘      └─────────┘     └──────────┘
+│ finishing gates ├─┘
+└─────────────────┘
 ```
 
 Timing connection boxes are located in 3 places, and facilitate the connection of the gates to the Timmy-2.
