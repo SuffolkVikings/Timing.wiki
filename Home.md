@@ -1,7 +1,7 @@
 ### This wiki is a how-to guide on how to set up the timing equipment for the Vikings Ski Club (Ipswich, UK).
 
-* [Software](wiki/Software)
-* [Hardware](wiki/Hardware-Setup)
+* [Software](wiki/Software) - a brief explaination on how to start and use the software for a blue ribbon.
+* [Hardware](wiki/Hardware-Setup) - an explaination on how to connect the equipment correctly.
 
 ### Some important links:
 * Software is supplied by [Vola](http://www.vola.fr):
