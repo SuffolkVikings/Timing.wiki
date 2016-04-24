@@ -1,6 +1,6 @@
 ### The regular timing equiment consists of the following:
 
-* Computer (with timing software; Vola Ski Pro??)
+* Computer (with timing software; Vola Ski Pro)
 	* must be used in conjuctions with the secure USB software lock
 * Alge-Timing Timmy-2 (hand-held timer)
 * Starting gates
@@ -30,4 +30,4 @@ The starting and finishing boxes have fixed connections to the box in the hut.
 
 Connect the timing box in the hut to Timmy-2 (connection slots are labelled)
 
-The Timmy-2 is finally connected to the computer via the Serial-to-USB cable.
+Finally, the Timmy-2 is connected to the computer via the Serial-to-USB cable.
