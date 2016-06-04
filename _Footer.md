@@ -1,0 +1,1 @@
+Copyright 2016 - Suffolk Vikings Ski Club
